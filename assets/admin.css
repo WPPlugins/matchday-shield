@@ -1,0 +1,130 @@
+/* Matchday shield's page and dashboard box. Red and green only mean status, and always sit beside a word */
+.matchday-shield .card {
+	max-width: 40rem;
+	padding: 1.5rem;
+}
+.matchday-shield .card > :last-child,
+.matchday-shield .card > form > :last-child {
+	margin-bottom: 0;
+}
+/* The same banner as in our other plugins. No gold in it: our gold means "you can click it" */
+.matchday-shield-banner {
+	display: flex;
+	align-items: center;
+	gap: 1.5rem;
+	margin-bottom: 1.75rem;
+	padding: 1.25rem 1.5rem;
+	border-radius: 8px;
+	background: #0c2232;
+	color: #f4f6f8;
+}
+.matchday-shield-banner img {
+	flex: none;
+}
+.matchday-shield-banner p {
+	margin: 0;
+	font-size: 0.875rem;
+}
+/* The dashboard styles headings with an id of its own, so this one needs its id to win */
+#matchday-shield-answer.matchday-shield-heading {
+	display: flex;
+	align-items: center;
+	gap: 0.75rem;
+	margin: 0.5rem 0;
+	padding: 0;
+	font-size: 1.25rem;
+	font-weight: 600;
+	line-height: 1.3;
+	overflow-wrap: anywhere;
+}
+.matchday-shield-heading:focus {
+	outline: none;
+}
+.matchday-shield-heading img {
+	flex: none;
+}
+.matchday-shield-stats {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 0.75rem;
+	margin: 1rem 0;
+}
+.matchday-shield-stats div {
+	display: flex;
+	flex-direction: column-reverse;
+	justify-content: flex-end;
+	padding: 0.75rem 1rem;
+	border-radius: 4px;
+	background: #f0f0f1;
+}
+.matchday-shield-stats dd {
+	margin: 0;
+	font-size: 1.75rem;
+	font-weight: 600;
+	line-height: 1.2;
+}
+.matchday-shield-title,
+.matchday-shield-offer {
+	margin-bottom: 0.5rem;
+	font-weight: 600;
+}
+.matchday-shield-days {
+	display: flex;
+	gap: 3px;
+}
+.matchday-shield-days i {
+	flex: 1;
+	height: 1.75rem;
+}
+.matchday-shield i {
+	border-radius: 3px;
+	background: #dcdcde;
+}
+.matchday-shield i.mark-b {
+	background: #e0392b;
+}
+.matchday-shield i.mark-s {
+	background: #159947;
+}
+.matchday-shield i.mark-w {
+	background: none;
+	box-shadow: inset 0 0 0 1.5px #646970;
+}
+.matchday-shield-ends,
+.matchday-shield-key,
+.matchday-shield-go {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.25rem 1rem;
+}
+.matchday-shield-ends {
+	justify-content: space-between;
+	margin: 0.25rem 0 0.5rem;
+	color: #50575e;
+}
+.matchday-shield-key li {
+	display: flex;
+	align-items: center;
+	gap: 0.5rem;
+	margin: 0;
+}
+.matchday-shield-key i {
+	width: 0.875rem;
+	height: 0.875rem;
+}
+@media (max-width: 600px) {
+	.matchday-shield-banner {
+		flex-direction: column;
+		align-items: flex-start;
+		gap: 1rem;
+	}
+	/* The file has some empty space around the crest */
+	.matchday-shield-banner img {
+		margin-left: -0.5rem;
+	}
+	.matchday-shield .button {
+		width: 100%;
+		text-align: center;
+	}
+}

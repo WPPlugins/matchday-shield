@@ -1,0 +1,117 @@
+# Copyright (C) 2026 Simple & Pretty
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ca\n"
+"MIME-Version: 1.0\n"
+"Project-Id-Version: Matchday shield 1.0.0\n"
+"X-Domain: matchday-shield\n"
+
+#. Plugin Name of the plugin
+#: matchday-shield.php:3
+msgid "Matchday shield"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: matchday-shield.php:4
+msgid "https://matchdayshield.com/"
+msgstr ""
+
+#. Description of the plugin
+#: matchday-shield.php:5
+msgid "Check whether the football blocks in Spain take your site offline."
+msgstr "Comprova si els bloquejos pel futbol a Espanya deixen el teu web sense connexió."
+
+#. Author of the plugin
+#: matchday-shield.php:9
+msgid "Simple & Pretty"
+msgstr ""
+
+#. Author URI of the plugin
+#: matchday-shield.php:10
+msgid "https://simpleandpretty.co/"
+msgstr ""
+
+#: includes/answer.php:45
+msgid "Too many checks came from your hosting provider at once. Wait a minute and try again."
+msgstr "Han arribat massa comprovacions alhora des del teu proveïdor d’allotjament. Espera un minut i torna-ho a provar."
+
+#: includes/answer.php:48
+msgid "The check didn’t go through. Try again in a few minutes."
+msgstr "La comprovació no s’ha completat. Torna-ho a provar d’aquí a uns minuts."
+
+#. translators: %s: the site's address, such as example.com.
+#: includes/answer.php:54
+#, php-format
+msgid "We couldn’t check %s"
+msgstr "No hem pogut comprovar %s"
+
+#: includes/answer.php:130
+msgid "Matchday shield keeps your site online during the blocks."
+msgstr "Matchday shield manté el teu web en línia durant els bloquejos."
+
+#: includes/answer.php:130
+msgid "We can email you if a block reaches your site. It’s free."
+msgstr "Et podem avisar per correu si un bloqueig afecta el teu web. És gratis."
+
+#: includes/answer.php:132
+msgid "Get Matchday shield"
+msgstr "Aconsegueix Matchday shield"
+
+#: includes/answer.php:132
+msgid "Email me if it gets blocked"
+msgstr "Avisa’m si el bloquegen"
+
+#: includes/answer.php:133
+#: includes/pages.php:146
+msgid "(opens in a new tab)"
+msgstr "(s’obre en una pestanya nova)"
+
+#: includes/pages.php:17
+#: includes/pages.php:31
+#: includes/pages.php:94
+msgid "Is your site blocked?"
+msgstr "El teu web està bloquejat?"
+
+#: includes/pages.php:56
+#: includes/pages.php:152
+msgid "Check this site"
+msgstr "Comprova aquest web"
+
+#: includes/pages.php:78
+msgid "Only an administrator can check this site."
+msgstr "Només un administrador pot comprovar aquest web."
+
+#: includes/pages.php:116
+msgid "See the details"
+msgstr "Mostra els detalls"
+
+#: includes/pages.php:125
+msgid "During football matches, internet providers in Spain block addresses that many websites share. Sites that have nothing to do with football go offline too."
+msgstr "Durant els partits de futbol, els operadors d’internet d’Espanya bloquegen adreces que comparteixen molts webs. També deixen de funcionar webs que no tenen res a veure amb el futbol."
+
+#: includes/pages.php:135
+msgid "This site isn’t on the public internet yet, so there’s nothing to check."
+msgstr "Aquest web encara no és a la internet pública, així que no hi ha res a comprovar."
+
+#. translators: %s: the site's address, such as example.com.
+#: includes/pages.php:143
+#, php-format
+msgid "The check sends your site’s address (%s) and your language to matchdayshield.com. We don’t keep them."
+msgstr "La comprovació envia l’adreça del teu web (%s) i el teu idioma a matchdayshield.com. No els guardem."
+
+#: includes/pages.php:145
+msgid "Privacy"
+msgstr "Privacitat"
+
+#: includes/pages.php:152
+msgid "Check again"
+msgstr "Torna a comprovar"
+
+#. translators: %s: a date and time.
+#: includes/pages.php:154
+#, php-format
+msgid "Last checked: %s"
+msgstr "Última comprovació: %s"
